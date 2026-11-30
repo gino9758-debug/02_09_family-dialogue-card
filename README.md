@@ -26,7 +26,8 @@ family-dialogue-card/
   ├── .gitignore
   ├── LICENSE
   ├── README.md
-  └── SKILL.md
+  ├── SKILL.md
+  └── repo-name.txt
 ```
 
 ## 使用
